@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOCKYMAN</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#27214f; --cream:#fff6e5; --red:#ff5d5d; --yellow:#ffc93c; --ink:#1b1638; }
+  * { box-sizing:border-box; margin:0; }
+  body { min-height:100vh; background:var(--bg); color:var(--cream); font-family:Nunito,sans-serif; text-align:center; }
+  /* sock cuff stripes */
+  .cuff { height:64px; background:linear-gradient(var(--red) 0 45%, var(--cream) 45% 62%, var(--yellow) 62% 82%, transparent 82%); }
+  main { max-width:420px; margin:auto; padding:32px 20px 48px; }
+  h1 { font:400 clamp(2.2rem,11vw,3rem) Bungee,sans-serif; }
+  p { margin:8px 0 32px; font-weight:600; }
+  .btn { display:block; width:100%; margin-bottom:14px; padding:16px; border:0; border-radius:14px; background:var(--cream); color:var(--ink); font:800 1.05rem Nunito,sans-serif; text-decoration:none; cursor:pointer; }
+  .btn:hover { background:var(--yellow); }
+  .btn:focus-visible { outline:3px solid var(--red); outline-offset:3px; }
+  .main-btn { background:var(--red); }
+</style>
+</head>
+<body>
+<div class="cuff"></div>
+<main>
+  <h1>SOCKYMAN</h1>
+  <p>Developer, artist</p>
+  <a class="btn main-btn" href="https://www.instagram.com/socky_mannn" target="_blank" rel="noopener">Commission (DM on Instagram)</a>
+  <a class="btn" href="https://www.tiktok.com/@socky_man" target="_blank" rel="noopener">TikTok</a>
+  <a class="btn" href="https://www.instagram.com/socky_mannn" target="_blank" rel="noopener">Instagram</a>
+  <button class="btn" id="discord" type="button" aria-live="polite">Discord: saygex039 (tap to copy)</button>
+</main>
+<script>
+  const b = document.getElementById('discord');
+  b.onclick = async () => {
+    try { await navigator.clipboard.writeText('saygex039'); b.textContent = 'Copied: saygex039'; }
+    catch (e) { b.textContent = 'Discord: saygex039'; }
+  };
+</script>
+</body>
+</html>
